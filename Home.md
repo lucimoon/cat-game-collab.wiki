@@ -1,1 +1,1 @@
-Welcome to the cat-game-collab wiki!
+Welcome to the "The Cat is a Jerk" collaborative wiki!
