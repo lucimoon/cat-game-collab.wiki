@@ -1,4 +1,6 @@
-The `Pickup` class is used to create `GameObjects` that can be held in the Player's mouth and carried around.
+The `Pickup` class is a type of `Interactable` used to create `GameObjects` that can be held in the Player's mouth and carried around.
+
+![2021-09-04-pickup-mouse](https://user-images.githubusercontent.com/75653211/139596369-81627b1b-f369-4ed5-a9bf-6d4942676ea6.gif)
 
 ## How To Create a New Pickup
 
