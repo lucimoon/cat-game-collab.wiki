@@ -1,5 +1,3 @@
-# Pickups
-
 The `Pickup` class is used to create `GameObjects` that can be held in the Player's mouth and carried around.
 
 ## How To Create a New Pickup
