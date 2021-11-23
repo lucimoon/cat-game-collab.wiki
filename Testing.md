@@ -2,6 +2,7 @@ The integration tests are "Play mode" test and the unit tests are "Edit mode" te
 
 * We're using the [Unity Test Framework](https://docs.unity3d.com/Packages/com.unity.test-framework@1.1/manual/index.html).
 * It uses [NUnit](https://docs.nunit.org/articles/nunit/intro.html) under the hood.
+* Added in [PR #27](https://github.com/gabxgonz/cat-game-collab/pull/27)
 
 ## Important Note
 `Assets/Scripts` is an [assembly](https://docs.microsoft.com/en-us/dotnet/standard/assembly/) named "Main". We need this to allow the test assemblies to have access to our game code. 
